@@ -1,0 +1,18 @@
+diff --git i/tty.c w/tty.c
+index 066df710..2334cb08 100644
+--- i/tty.c
++++ w/tty.c
+@@ -2661,12 +2661,9 @@ tty_attributes(struct tty *tty, const struct grid_cell *gc,
+ 	gc2.fg = tty_map_theme_colour(tty, gc2.fg);
+ 	gc2.bg = tty_map_theme_colour(tty, gc2.bg);
+ 	gc2.us = tty_map_theme_colour(tty, gc2.us);
++	/* tmux-dimmed: dim= darkens only the background, text keeps its colour. */
+ 	if (style_ctx->dim != 0) {
+-		gc2.fg = tty_dim_default_colour(tty, gc2.fg, 1);
+ 		gc2.bg = tty_dim_default_colour(tty, gc2.bg, 0);
+-		changed = colour_dim(gc2.fg, style_ctx->dim);
+-		if (changed != -1)
+-			gc2.fg = changed;
+ 		changed = colour_dim(gc2.bg, style_ctx->dim);
+ 		if (changed != -1)
+ 			gc2.bg = changed;
