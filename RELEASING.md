@@ -19,7 +19,7 @@ push code → ./release.sh <version> → release.yml builds → release publishe
 | Repo | Lang | Version file | release.sh path | Tap target | Asset(s) |
 |---|---|---|---|---|---|
 | [redis-tui](https://github.com/bearded-giant/redis-tui) | Go | none (ldflags) | `./release.sh <ver>` | `Casks/redis-tui.rb` (goreleaser inline) | binaries + .deb/.rpm/.apk |
-| [gitlab-monitor](https://github.com/bearded-giant/gitlab-monitor) | Python | `pyproject.toml` | `./release.sh <ver>` | `Formula/gitlab-monitor.rb` | `glmon-aarch64-apple-darwin` |
+| [forgehand](https://github.com/bearded-giant/forgehand) | Python | `pyproject.toml` | `./release.sh <ver>` | `Formula/forgehand.rb` | `forgehand-aarch64-apple-darwin` |
 | [mdlive](https://github.com/bearded-giant/mdlive) | Rust | `Cargo.toml` + `src-tauri/Cargo.toml` + `tauri.conf.json` | `./release.sh <ver>` | `Formula/mdlive.rb` + `Casks/mdlive-app.rb` | `mdlive-*` per arch + `mdlive_*.dmg` |
 | [gproxy](https://github.com/bearded-giant/gproxy) | Rust | `crates/*/Cargo.toml` + `tauri.conf.json` | `./release.sh <ver>` | `Formula/giant-proxy-cli.rb` + `Casks/giant-proxy.rb` | `gproxy-v*-aarch64-apple-darwin.tar.gz` + `Giant.Proxy_*.dmg` |
 

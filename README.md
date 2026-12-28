@@ -6,7 +6,7 @@ Homebrew formulae for [bearded-giant](https://github.com/bearded-giant) projects
 
 ```bash
 brew tap bearded-giant/tap
-brew install gitlab-monitor
+brew install forgehand
 brew install mdlive
 brew install tmux-dimmed
 brew install --cask redis-tui
@@ -23,7 +23,7 @@ brew install giant-proxy-cli           # CLI + daemon only (headless)
 
 | Formula | Description |
 |---------|-------------|
-| [gitlab-monitor](https://github.com/bearded-giant/gitlab-monitor) | K9s-style TUI for monitoring GitLab pipelines |
+| [forgehand](https://github.com/bearded-giant/forgehand) | K9s-style TUI for GitLab and GitHub pipelines and merge requests |
 | [mdlive](https://github.com/bearded-giant/mdlive) | Markdown workspace server for AI coding agents |
 | [redis-tui](https://github.com/bearded-giant/redis-tui) (cask) | TUI for managing Redis databases |
 | [giant-proxy](https://github.com/bearded-giant/gproxy) (cask) | Giant Proxy app + CLI + daemon |
@@ -33,7 +33,7 @@ brew install giant-proxy-cli           # CLI + daemon only (headless)
 ## Updating
 
 ```bash
-brew upgrade gitlab-monitor
+brew upgrade forgehand
 brew upgrade mdlive
 brew upgrade tmux-dimmed
 brew upgrade --cask redis-tui
