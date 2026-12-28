@@ -6,6 +6,7 @@ Homebrew formulae for [bearded-giant](https://github.com/bearded-giant) projects
 
 ```bash
 brew tap bearded-giant/tap
+brew trust bearded-giant/tap   # Homebrew only loads third-party taps you trust
 brew install forgehand
 brew install mdlive
 brew install tmux-dimmed
